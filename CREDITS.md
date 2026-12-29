@@ -1,3 +1,10 @@
+# Credits
+
+This repository is a fork of [prsdm/mlops-project](https://github.com/prsdm/mlops-project). The original work is by its authors and is used under the licence below.
+
+## Licence (originally `LICENSE`)
+
+```text
                                 Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -199,3 +206,4 @@
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+```

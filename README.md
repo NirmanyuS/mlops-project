@@ -77,4 +77,4 @@ run monitor.ipynb file
 
 Copyright © 2024, [Prasad Mahamulkar](https://github.com/prsdm).
 
-Released under the [Apache-2.0 license](LICENSE).
+Released under the [Apache-2.0 license](CREDITS.md).
